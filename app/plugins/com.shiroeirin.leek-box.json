@@ -12,10 +12,10 @@
   "author": "ShiroEirin",
   "repo": "https://github.com/ShiroEirin/snow-leek-box",
   "homepage": "https://github.com/ShiroEirin/snow-leek-box",
-  "version": "1.4.0",
-  "tag": "v1.4.0",
-  "asset": "snow-leek-box-v1.4.0.zip",
-  "sha256": "44c214d87655c74fc1ba9220295d0ca3d9a919b69d033c304810c5bf4fd04f24",
+  "version": "1.4.1",
+  "tag": "v1.4.1",
+  "asset": "snow-leek-box-v1.4.1.zip",
+  "sha256": "9c3942b04b0f1d1fce63fddb5cf5b339ffab55deba30f28bca0f7a2508565d59",
   "privacy": [
     "network"
   ],
