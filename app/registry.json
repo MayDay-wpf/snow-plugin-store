@@ -733,6 +733,39 @@
       "icon": "lucide:Route"
     },
     {
+      "id": "com.snow.subscription-meter",
+      "kind": "script",
+      "name": {
+        "default": "Subscription Quota",
+        "zh-CN": "订阅余量",
+        "zh-TW": "訂閱餘量"
+      },
+      "description": {
+        "default": "Client script plugin: a persistent entry in the chat input bar opens a hover panel showing Snow AI Router subscription quota - plan, status and expiry, used quota and the quota window. Supports token sign-in, manual and scheduled refresh, and keeps the last snapshot when a request fails.",
+        "zh-CN": "客户端脚本插件：聊天输入栏常驻入口，悬停展开 Snow AI Router 订阅余量（订阅计划、状态与有效期、已用额度与配额窗口）；支持 token 登录、手动与定时刷新，请求失败时保留上一次快照。",
+        "zh-TW": "客戶端腳本外掛：聊天輸入列常駐入口，懸停展開 Snow AI Router 訂閱餘量（訂閱方案、狀態與有效期、已用額度與配額視窗）；支援 token 登入、手動與定時重新整理，請求失敗時保留上一次快照。"
+      },
+      "author": "azhu949",
+      "repo": "https://github.com/azhu949/snow-plugins",
+      "homepage": "https://github.com/azhu949/snow-plugins/tree/main/snow-subscription-meter",
+      "version": "0.1.0",
+      "tag": "subscription-meter/v0.1.0",
+      "asset": "snow-subscription-meter.user.js",
+      "downloadUrl": "https://github.com/azhu949/snow-plugins/releases/download/subscription-meter%2Fv0.1.0/snow-subscription-meter.user.js",
+      "sha256": "22c02a0efdd41c81306044ff08ef4a74f1bd2d347ff262dc59403f0fc51a0f70",
+      "icon": "lucide:CalendarClock",
+      "privacy": [],
+      "tags": [
+        "client-script",
+        "subscription",
+        "quota",
+        "usage",
+        "router",
+        "订阅",
+        "余量"
+      ]
+    },
+    {
       "id": "com.snow.token-meter",
       "kind": "script",
       "name": {
