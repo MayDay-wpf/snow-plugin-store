@@ -292,10 +292,10 @@
       "author": "ShiroEirin",
       "repo": "https://github.com/ShiroEirin/snow-leek-box",
       "homepage": "https://github.com/ShiroEirin/snow-leek-box",
-      "version": "1.4.0",
-      "tag": "v1.4.0",
-      "asset": "snow-leek-box-v1.4.0.zip",
-      "sha256": "44c214d87655c74fc1ba9220295d0ca3d9a919b69d033c304810c5bf4fd04f24",
+      "version": "1.4.1",
+      "tag": "v1.4.1",
+      "asset": "snow-leek-box-v1.4.1.zip",
+      "sha256": "9c3942b04b0f1d1fce63fddb5cf5b339ffab55deba30f28bca0f7a2508565d59",
       "privacy": [
         "network"
       ],
@@ -479,7 +479,7 @@
       "kind": "tool"
     },
     {
-      "sha256": "da047a9822e8d316d8530f656333b8df30eb3bcde7781f92e8d806d951dafe62",
+      "sha256": "58ad0e656bdabe8140b8a6e39b11ad9db1f360f36a45a32361b8784015973d83",
       "id": "com.snow.fix-bench",
       "privacy": [
         "conversations",
@@ -487,11 +487,11 @@
         "git",
         "mcpSecrets"
       ],
-      "version": "2.14.3",
+      "version": "2.14.4",
       "kind": "script",
-      "tag": "fix-bench/v2.14.3",
+      "tag": "fix-bench/v2.14.4",
       "author": "azhu949",
-      "downloadUrl": "https://github.com/azhu949/snow-plugins/releases/download/fix-bench%2Fv2.14.3/snow-fix-bench.user.js",
+      "downloadUrl": "https://github.com/azhu949/snow-plugins/releases/download/fix-bench%2Fv2.14.4/snow-fix-bench.user.js",
       "name": {
         "zh-TW": "修復工作台",
         "default": "Fix Bench",
@@ -510,9 +510,9 @@
       "icon": "lucide:Wrench",
       "repo": "https://github.com/azhu949/snow-plugins",
       "description": {
-        "zh-TW": "客戶端腳本外掛：聊天輸入框工具列扳手入口與置中浮層工作台，涵蓋程式碼審查、issue 追蹤、批次修復與結果清理的閉環；另帶視窗頂部可拖動的跨專案執行監控面板，issue 依專案隔離儲存在腳本私有儲存。",
-        "default": "Client script plugin: a floating workbench opened from the chat input toolbar, covering code review, issue tracking, batch fixing and result cleanup, plus a draggable cross-project execution monitor at the top of the window; issues are stored per project in the script's private storage.",
-        "zh-CN": "客户端脚本插件：聊天输入框工具栏扳手入口与居中浮层工作台，覆盖代码审查、issue 跟踪、批量修复与结果清理的闭环；另带窗口顶部可拖动的跨项目执行监控面板，issue 按项目隔离保存在脚本私有存储。"
+        "zh-TW": "客戶端腳本外掛：聊天輸入框工具列扳手入口與置中浮層工作台，涵蓋程式碼審查、issue 追蹤、批次修復與結果清理的閉環；另帶視窗頂部可拖動的跨專案執行監控膠囊；設定面板分組並支援收合詳情，執行參數可按專案覆蓋 API 供應商、模型與並行上限。",
+        "default": "Client script plugin: a floating workbench opened from the chat input toolbar, covering code review, issue tracking, batch fixing and result cleanup, plus a draggable cross-project execution monitor at the top of the window; the settings panel is grouped with collapsible details, and per-project execution can override API profile, model and parallel limit.",
+        "zh-CN": "客户端脚本插件：聊天输入框工具栏扳手入口与居中浮层工作台，覆盖代码审查、issue 跟踪、批量修复与结果清理的闭环；另带窗口顶部可拖动的跨项目执行监控胶囊；设置面板分组并支持收起详情，执行参数可按项目覆盖 API 供应商、模型与并行上限。"
       },
       "homepage": "https://github.com/azhu949/snow-plugins/tree/main/snow-fix-bench"
     },
