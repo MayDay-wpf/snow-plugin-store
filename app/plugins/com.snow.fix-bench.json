@@ -1,5 +1,5 @@
 {
-  "sha256": "58ad0e656bdabe8140b8a6e39b11ad9db1f360f36a45a32361b8784015973d83",
+  "sha256": "93917e06d34083170fec856073d8ced62c09126795472361aae7c7f5f4831619",
   "id": "com.snow.fix-bench",
   "privacy": [
     "conversations",
@@ -7,11 +7,11 @@
     "git",
     "mcpSecrets"
   ],
-  "version": "2.14.4",
+  "version": "2.14.5",
   "kind": "script",
-  "tag": "fix-bench/v2.14.4",
+  "tag": "fix-bench/v2.14.5",
   "author": "azhu949",
-  "downloadUrl": "https://github.com/azhu949/snow-plugins/releases/download/fix-bench%2Fv2.14.4/snow-fix-bench.user.js",
+  "downloadUrl": "https://github.com/azhu949/snow-plugins/releases/download/fix-bench%2Fv2.14.5/snow-fix-bench.user.js",
   "name": {
     "zh-TW": "修復工作台",
     "default": "Fix Bench",
