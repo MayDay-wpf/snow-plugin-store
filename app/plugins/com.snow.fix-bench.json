@@ -1,5 +1,5 @@
 {
-  "sha256": "21e2e24319e8d669813219be1bd76aa8c32091f3780d332351aec33dbe740573",
+  "sha256": "5c5c3d7af89ecaa2bc814439851a2038b6484e03384242bef1f56ed11effc5b7",
   "id": "com.snow.fix-bench",
   "privacy": [
     "conversations",
@@ -7,11 +7,11 @@
     "git",
     "mcpSecrets"
   ],
-  "version": "2.14.6",
+  "version": "2.14.7",
   "kind": "script",
-  "tag": "fix-bench/v2.14.6",
+  "tag": "fix-bench/v2.14.7",
   "author": "azhu949",
-  "downloadUrl": "https://github.com/azhu949/snow-plugins/releases/download/fix-bench%2Fv2.14.6/snow-fix-bench.user.js",
+  "downloadUrl": "https://github.com/azhu949/snow-plugins/releases/download/fix-bench%2Fv2.14.7/snow-fix-bench.user.js",
   "name": {
     "zh-TW": "修復工作台",
     "default": "Fix Bench",
@@ -30,9 +30,9 @@
   "icon": "lucide:Wrench",
   "repo": "https://github.com/azhu949/snow-plugins",
   "description": {
-    "zh-TW": "客戶端腳本外掛：聊天輸入框工具列扳手入口與置中浮層工作台，涵蓋程式碼審查、issue 追蹤、批次修復與結果清理的閉環；另帶視窗頂部可拖動的跨專案執行監控膠囊；設定面板分組並支援收合詳情，新增「介面」分組可關閉頂部的執行監控膠囊，執行參數可按專案覆蓋 API 供應商、模型與並行上限。",
-    "default": "Client script plugin: a floating workbench opened from the chat input toolbar, covering code review, issue tracking, batch fixing and result cleanup, plus a draggable cross-project execution monitor at the top of the window; the settings panel is grouped with collapsible details, and a new Interface group can hide the execution monitor capsule; per-project execution can override API profile, model and parallel limit.",
-    "zh-CN": "客户端脚本插件：聊天输入框工具栏扳手入口与居中浮层工作台，覆盖代码审查、issue 跟踪、批量修复与结果清理的闭环；另带窗口顶部可拖动的跨项目执行监控胶囊；设置面板分组并支持收起详情，新增「界面」分组可关闭顶部的执行监控胶囊，执行参数可按项目覆盖 API 供应商、模型与并行上限。"
+    "zh-TW": "客戶端腳本外掛：聊天輸入框工具列扳手入口與置中浮層工作台，涵蓋程式碼審查、issue 追蹤、批次修復與結果清理的閉環；另帶視窗頂部可拖動的跨專案執行監控膠囊；設定面板分組並支援收合詳情，新增「介面」分組可關閉頂部的執行監控膠囊，執行參數可按專案覆蓋 API 供應商、模型與並行上限。新增「修復記錄」頁籤，按專案保留最近 10 條修復流程與 issue 快照，清理後仍可回看。",
+    "default": "Client script plugin: a floating workbench opened from the chat input toolbar, covering code review, issue tracking, batch fixing and result cleanup, plus a draggable cross-project execution monitor at the top of the window; the settings panel is grouped with collapsible details, and a new Interface group can hide the execution monitor capsule; per-project execution can override API profile, model and parallel limit. A new Fix History tab keeps the latest 10 fix runs per project with issue snapshots, so results stay reviewable after cleanup.",
+    "zh-CN": "客户端脚本插件：聊天输入框工具栏扳手入口与居中浮层工作台，覆盖代码审查、issue 跟踪、批量修复与结果清理的闭环；另带窗口顶部可拖动的跨项目执行监控胶囊；设置面板分组并支持收起详情，新增「界面」分组可关闭顶部的执行监控胶囊，执行参数可按项目覆盖 API 供应商、模型与并行上限。新增「修复记录」页签，按项目保留最近 10 条修复流程与 issue 快照，清理后仍可回看。"
   },
   "homepage": "https://github.com/azhu949/snow-plugins/tree/main/snow-fix-bench"
 }
