@@ -16,11 +16,11 @@
   "author": "Snow App",
   "repo": "https://github.com/azhu949/snow-plugins",
   "homepage": "https://github.com/azhu949/snow-plugins/tree/main/snow-docker",
-  "version": "0.1.2",
-  "tag": "docker-panel/v0.1.2",
-  "asset": "com.snow.docker-panel-0.1.2.zip",
-  "downloadUrl": "https://github.com/azhu949/snow-plugins/releases/download/docker-panel%2Fv0.1.2/com.snow.docker-panel-0.1.2.zip",
-  "sha256": "709359c21595b087396e2086d3ed394e3c4d3a6f5ede0cd82356dbd4e46fb7c6",
+  "version": "0.1.3",
+  "tag": "docker-panel/v0.1.3",
+  "asset": "com.snow.docker-panel-0.1.3.zip",
+  "downloadUrl": "https://github.com/azhu949/snow-plugins/releases/download/docker-panel%2Fv0.1.3/com.snow.docker-panel-0.1.3.zip",
+  "sha256": "db74fea34ca76789485e30f1e494d4917c53987f6c8e7b31651ebf0fe957cea8",
   "privacy": [
     "network"
   ],
