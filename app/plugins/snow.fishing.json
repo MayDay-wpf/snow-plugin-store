@@ -1,0 +1,27 @@
+{
+  "kind": "script",
+  "id": "snow.fishing",
+  "name": {
+    "default": "Waiting Fishing",
+    "zh-CN": "摸鱼钓鱼",
+    "zh-TW": "摸魚釣魚"
+  },
+  "description": {
+    "default": "Client script: while the AI is generating, fish from a draggable pixel boat - charge a cast, wait for the bite, hold to reel in, and let go when the fish runs. 100 species, 4 traits and a local catch log; bites come faster during streaming.",
+    "zh-CN": "客户端脚本：等 AI 生成时在可拖动的像素小船上钓两竿 —— 蓄力抛竿、浮标咬钩、按住收线、鱼发力时松手来回收线。100 种鱼、4 种性状、本地图鉴；生成期间咬钩更快。",
+    "zh-TW": "客戶端腳本：等 AI 生成時在可拖動的像素小船上釣兩竿 —— 蓄力拋竿、浮標咬鉤、按住收線、魚發力時鬆手來回收線。100 種魚、4 種性狀、本地圖鑑；生成期間咬鉤更快。"
+  },
+  "author": "kedou",
+  "repo": "https://github.com/xb0or/snow-plugins",
+  "version": "0.2.2",
+  "tag": "fishing/v0.2.2",
+  "asset": "snow-fishing.user.js",
+  "sha256": "d9db746f3a57567ecb5fe2d14f304e45617a2aa9b904181376be484201ee9ea2",
+  "tags": [
+    "client-script",
+    "game",
+    "idle",
+    "fishing"
+  ],
+  "icon": "lucide:Fish"
+}
