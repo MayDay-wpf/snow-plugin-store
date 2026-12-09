@@ -1,0 +1,21 @@
+{
+  "kind": "script",
+  "id": "snow.token-leaderboard",
+  "name": {
+    "default": "Token Leaderboard Badge",
+    "zh-CN": "Token 排行榜徽标"
+  },
+  "description": {
+    "default": "Center a token usage rank badge in the Snow App top bar. Reports daily usage per model to a built-in leaderboard service; only usage numbers and model names are sent.",
+    "zh-CN": "在 Snow App 顶栏居中显示 Token 用量排名与距上一名差值。按日期与模型汇总上报到内置排行榜服务，只发送用量数值与模型名，不上传对话、Prompt、API Key 或项目路径。"
+  },
+  "author": "kedou",
+  "repo": "https://github.com/xb0or/snow-plugins",
+  "version": "1.2.0",
+  "tag": "token-leaderboard/v1.2.0",
+  "asset": "snow-token-leaderboard.user.js",
+  "sha256": "b020a7fbf6b569a19540ca0203ac5a7000b6c7933a9ef85d6a1d45c9018034ba",
+  "privacy": ["usage"],
+  "tags": ["client-script", "usage", "leaderboard", "rank", "token"],
+  "icon": "lucide:Trophy"
+}
