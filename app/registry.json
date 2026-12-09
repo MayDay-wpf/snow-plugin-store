@@ -775,25 +775,28 @@
         "zh-TW": "訂閱餘量"
       },
       "description": {
-        "default": "Client script plugin: a persistent entry in the chat input bar opens a hover panel showing Snow AI Router subscription quota - plan, status and expiry, used quota and quota windows - plus an exhaustion forecast with hourly burn rate and time to empty. Supports token sign-in, manual and scheduled refresh, Chinese/English interface, subscription switching, and keeps the last snapshot when a request fails.",
-        "zh-CN": "客户端脚本插件：聊天输入栏常驻入口，悬停展开 Snow AI Router 订阅余量（订阅计划、状态与有效期、已用额度与配额窗口），并给出额度耗尽预测与每小时消耗；支持 token 登录、手动与定时刷新、订阅切换、中英繁三语界面，请求失败时保留上一次快照。",
-        "zh-TW": "客戶端腳本外掛：聊天輸入列常駐入口，懸停展開 Snow AI Router 訂閱餘量（訂閱方案、狀態與有效期、已用額度與配額視窗），並給出額度耗盡預測與每小時消耗；支援 token 登入、手動與定時重新整理、訂閱切換、中英繁三語介面，請求失敗時保留上一次快照。"
+        "default": "Client script plugin: a persistent entry in the chat input bar opens a hover panel showing Snow AI Router subscription quota - plan, status and expiry, used quota and quota windows - plus an exhaustion forecast with hourly burn rate and local token usage for each window and the subscription period. Supports token sign-in, manual and scheduled refresh, profile filtering, Chinese/English interface, subscription switching, and keeps the last snapshot when a request fails.",
+        "zh-CN": "客户端脚本插件：聊天输入栏常驻入口，悬停展开 Snow AI Router 订阅余量（订阅计划、状态与有效期、已用额度与配额窗口），并给出额度耗尽预测、每小时消耗，以及各配额窗口与订阅有效期内的本机 token 用量；支持 token 登录、手动与定时刷新、订阅切换与 API 档案筛选，中英繁三语界面，请求失败时保留上一次快照。",
+        "zh-TW": "客戶端腳本外掛：聊天輸入列常駐入口，懸停展開 Snow AI Router 訂閱餘量（訂閱方案、狀態與有效期、已用額度與配額視窗），並給出額度耗盡預測、每小時消耗，以及各配額視窗與訂閱有效期內的本機 token 用量；支援 token 登入、手動與定時重新整理、訂閱切換與 API 檔案篩選，中英繁三語介面，請求失敗時保留上一次快照。"
       },
       "author": "azhu949",
       "repo": "https://github.com/azhu949/snow-plugins",
       "homepage": "https://github.com/azhu949/snow-plugins/tree/main/snow-subscription-meter",
-      "version": "0.1.2",
-      "tag": "subscription-meter/v0.1.2",
+      "version": "0.1.3",
+      "tag": "subscription-meter/v0.1.3",
       "asset": "snow-subscription-meter.user.js",
-      "downloadUrl": "https://github.com/azhu949/snow-plugins/releases/download/subscription-meter%2Fv0.1.2/snow-subscription-meter.user.js",
-      "sha256": "2e7bf20e374efa61c8a46364bfc23db77c3caf7911ed29f27fc05ef5dfd3cbd2",
+      "downloadUrl": "https://github.com/azhu949/snow-plugins/releases/download/subscription-meter%2Fv0.1.3/snow-subscription-meter.user.js",
+      "sha256": "ab9c188c011543a032444b0b6bd6e6efba51136aa57b00800ad2bf0ab9d8e3b2",
       "icon": "lucide:CalendarClock",
-      "privacy": [],
+      "privacy": [
+        "usage"
+      ],
       "tags": [
         "client-script",
         "subscription",
         "quota",
         "usage",
+        "tokens",
         "forecast",
         "router",
         "订阅",
