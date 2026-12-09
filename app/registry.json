@@ -670,6 +670,40 @@
       "icon": "lucide:WandSparkles"
     },
     {
+      "id": "com.snow.qq-viewer",
+      "kind": "plugin",
+      "name": {
+        "default": "QQ Messages",
+        "zh-CN": "QQ 消息",
+        "zh-TW": "QQ 訊息"
+      },
+      "description": {
+        "default": "Read-only viewer for local QQ NT chat history: conversation list, message bubbles, search and incremental sync by decrypting a copy of nt_msg.db. Never writes back to the QQ data directory and never talks to Tencent servers.",
+        "zh-CN": "本机 QQ NT 聊天记录只读查看器：会话列表、消息气泡、搜索与增量同步。插件只解密 nt_msg.db 的副本，绝不写回 QQ 数据目录，也不连接腾讯服务器。",
+        "zh-TW": "本機 QQ NT 聊天記錄唯讀檢視器：會話清單、訊息氣泡、搜尋與增量同步。外掛只解密 nt_msg.db 的副本，絕不寫回 QQ 資料目錄，也不連線騰訊伺服器。"
+      },
+      "author": "Snow App",
+      "repo": "https://github.com/azhu949/snow-plugins",
+      "homepage": "https://github.com/azhu949/snow-plugins/tree/main/snow-qq-viewer",
+      "version": "0.1.1",
+      "tag": "qq-viewer/v0.1.1",
+      "asset": "com.snow.qq-viewer-0.1.1.zip",
+      "downloadUrl": "https://github.com/azhu949/snow-plugins/releases/download/qq-viewer%2Fv0.1.1/com.snow.qq-viewer-0.1.1.zip",
+      "sha256": "ae5163e9d82b51b06374ea31f8511f0cfde05e178f3dc7d175c8ee270720da1c",
+      "icon": "lucide:MessagesSquare",
+      "privacy": [
+        "network"
+      ],
+      "tags": [
+        "qq",
+        "chat",
+        "history",
+        "viewer",
+        "消息",
+        "聊天记录"
+      ]
+    },
+    {
       "id": "com.snow.session-file-count",
       "kind": "plugin",
       "name": {
