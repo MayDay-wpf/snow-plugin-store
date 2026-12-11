@@ -3,6 +3,33 @@
   "generated": true,
   "plugins": [
     {
+      "id": "com.basui.translator",
+      "name": {
+        "default": "Translator",
+        "en": "Translator",
+        "zh-CN": "翻译助手",
+        "zh-TW": "翻譯助手"
+      },
+      "description": {
+        "default": "Inline & panel translation for LLM thinking, Git commit tree, assistant replies, and sidebar titles using Google GTX + Edge cascade or custom/AI endpoints.",
+        "zh-CN": "基于 Google GTX + Edge 免费双路级联（可选自定义端点或 AI 模型）的翻译插件，原生支持 LLM 思考过程、Git 提交树、AI 回复、侧边栏标题及右侧快速翻译面板。",
+        "zh-TW": "基於 Google GTX + Edge 免費雙路級聯（可選自訂端點或 AI 模型）的翻譯外掛，原生支援 LLM 思考過程、Git 提交樹、AI 回覆、側邊欄標題與右側快速翻譯面板。"
+      },
+      "repo": "https://github.com/BaSui01/snow-plugins",
+      "homepage": "https://github.com/BaSui01/snow-plugins/tree/main/plugins/translator",
+      "author": "BaSui",
+      "minAppVersion": "0.6.0",
+      "version": "0.1.1",
+      "tag": "translator/v0.1.1",
+      "asset": "translator-0.1.1.zip",
+      "downloadUrl": "https://github.com/BaSui01/snow-plugins/releases/download/translator%2Fv0.1.1/translator-0.1.1.zip",
+      "sha256": "2bf313f995ade6c06766f9ec592a136a6e5d2fac9bef750999e44fad91832c85",
+      "privacy": [
+        "network"
+      ],
+      "kind": "plugin"
+    },
+    {
       "id": "com.github.xqchencn.snow-file-explorer",
       "kind": "plugin",
       "name": {
@@ -653,11 +680,11 @@
       "author": "BaSui01",
       "repo": "https://github.com/BaSui01/snow-plugins",
       "homepage": "https://github.com/BaSui01/snow-plugins/tree/main/plugins/prompt-optimizer",
-      "version": "1.4.3",
-      "tag": "prompt-optimizer/v1.4.3",
-      "asset": "prompt-optimizer-1.4.3.zip",
-      "downloadUrl": "https://github.com/BaSui01/snow-plugins/releases/download/prompt-optimizer%2Fv1.4.3/prompt-optimizer-1.4.3.zip",
-      "sha256": "b2215603f29d8d8ec564c8f3cecdf8af7f5b1581beb50c108e238b1ce70cef22",
+      "version": "1.4.4",
+      "tag": "prompt-optimizer/v1.4.4",
+      "asset": "prompt-optimizer-1.4.4.zip",
+      "downloadUrl": "https://github.com/BaSui01/snow-plugins/releases/download/prompt-optimizer%2Fv1.4.4/prompt-optimizer-1.4.4.zip",
+      "sha256": "9bdd28b1857dc76b300ae6f1cf1b8b0d7f8a010aa5c7d3c5da03cdfef6e46964",
       "privacy": [
         "messages",
         "projectContext"
@@ -719,11 +746,11 @@
       "author": "小青枣 & Snow App contributors",
       "repo": "https://github.com/BaSui01/snow-plugins",
       "homepage": "https://github.com/BaSui01/snow-plugins/tree/main/plugins/session-file-count",
-      "version": "1.1.9",
-      "tag": "session-file-count/v1.1.9",
-      "asset": "session-file-count-1.1.9.zip",
-      "downloadUrl": "https://github.com/BaSui01/snow-plugins/releases/download/session-file-count%2Fv1.1.9/session-file-count-1.1.9.zip",
-      "sha256": "cb3d7b812ce6df24a43967a5eddc087db969064b908722b03baa51fd4a1e5f8d",
+      "version": "1.1.10",
+      "tag": "session-file-count/v1.1.10",
+      "asset": "session-file-count-1.1.10.zip",
+      "downloadUrl": "https://github.com/BaSui01/snow-plugins/releases/download/session-file-count%2Fv1.1.10/session-file-count-1.1.10.zip",
+      "sha256": "0a38eb4bd21c2f294378726c29ecafad9e63ce85dcc28f41480db9b32fb53935",
       "privacy": [],
       "tags": [
         "会话",
