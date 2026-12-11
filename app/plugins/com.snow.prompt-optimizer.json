@@ -14,11 +14,11 @@
   "author": "BaSui01",
   "repo": "https://github.com/BaSui01/snow-plugins",
   "homepage": "https://github.com/BaSui01/snow-plugins/tree/main/plugins/prompt-optimizer",
-  "version": "1.4.3",
-  "tag": "prompt-optimizer/v1.4.3",
-  "asset": "prompt-optimizer-1.4.3.zip",
-  "downloadUrl": "https://github.com/BaSui01/snow-plugins/releases/download/prompt-optimizer%2Fv1.4.3/prompt-optimizer-1.4.3.zip",
-  "sha256": "b2215603f29d8d8ec564c8f3cecdf8af7f5b1581beb50c108e238b1ce70cef22",
+  "version": "1.4.4",
+  "tag": "prompt-optimizer/v1.4.4",
+  "asset": "prompt-optimizer-1.4.4.zip",
+  "downloadUrl": "https://github.com/BaSui01/snow-plugins/releases/download/prompt-optimizer%2Fv1.4.4/prompt-optimizer-1.4.4.zip",
+  "sha256": "9bdd28b1857dc76b300ae6f1cf1b8b0d7f8a010aa5c7d3c5da03cdfef6e46964",
   "privacy": [
     "messages",
     "projectContext"
