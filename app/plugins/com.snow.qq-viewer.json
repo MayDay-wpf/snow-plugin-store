@@ -14,11 +14,11 @@
   "author": "Snow App",
   "repo": "https://github.com/azhu949/snow-plugins",
   "homepage": "https://github.com/azhu949/snow-plugins/tree/main/snow-qq-viewer",
-  "version": "0.1.1",
-  "tag": "qq-viewer/v0.1.1",
-  "asset": "com.snow.qq-viewer-0.1.1.zip",
-  "downloadUrl": "https://github.com/azhu949/snow-plugins/releases/download/qq-viewer%2Fv0.1.1/com.snow.qq-viewer-0.1.1.zip",
-  "sha256": "ae5163e9d82b51b06374ea31f8511f0cfde05e178f3dc7d175c8ee270720da1c",
+  "version": "0.1.2",
+  "tag": "qq-viewer/v0.1.2",
+  "asset": "com.snow.qq-viewer-0.1.2.zip",
+  "downloadUrl": "https://github.com/azhu949/snow-plugins/releases/download/qq-viewer%2Fv0.1.2/com.snow.qq-viewer-0.1.2.zip",
+  "sha256": "07a3a890f0543f86ca61ac80cd17d3c1d369060e46cc4f692056489a7f4bbb6b",
   "icon": "lucide:MessagesSquare",
   "privacy": [
     "network"
