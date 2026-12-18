@@ -17,7 +17,7 @@
   "version": "0.1.7",
   "tag": "subscription-meter/v0.1.7",
   "asset": "snow-subscription-meter.user.js",
-  "downloadUrl": "https://github.com/azhu949/snow-plugins/releases/download/subscription-meter%2Fv0.1.6/snow-subscription-meter.user.js",
+  "downloadUrl": "https://github.com/azhu949/snow-plugins/releases/download/subscription-meter%2Fv0.1.7/snow-subscription-meter.user.js",
   "sha256": "6a42c5fd00b4c69fe4ecfe61cda55a74e56de108e461aa07b95e306fedbdc8b5",
   "icon": "lucide:CalendarClock",
   "privacy": [],
