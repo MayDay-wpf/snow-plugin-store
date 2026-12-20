@@ -7,18 +7,18 @@
     "zh-TW": "訂閱餘量"
   },
   "description": {
-    "default": "Client script plugin: a persistent entry in the chat input bar opens a hover panel showing Snow AI Router subscription quota - plan, status and expiry, used quota and quota windows - plus an exhaustion forecast with hourly burn rate and account-wide token usage read from the site usage API, including a whole-window quota token estimate. A dedicated request-log dialog lists per-request details with window filters, pagination and a range total. Supports token sign-in, manual and scheduled refresh, subscription switching, and keeps the last snapshot when a request fails.",
-    "zh-CN": "客户端脚本插件：聊天输入栏常驻入口，悬停展开 Snow AI Router 订阅余量（订阅计划、状态与有效期、已用额度与配额窗口），并给出额度耗尽预测、每小时消耗，以及从站点用量接口读取的账号维度 token 用量与「本窗口额度全部使用约多少 token」换算；另提供「请求记录」大弹窗，按窗口筛选分页展示每次请求明细与区间合计；支持 token 登录、手动与定时刷新、订阅切换，中英繁三语界面，请求失败时保留上一次快照。",
-    "zh-TW": "客戶端腳本外掛：聊天輸入列常駐入口，懸停展開 Snow AI Router 訂閱餘量（訂閱方案、狀態與有效期、已用額度與配額視窗），並給出額度耗盡預測、每小時消耗，以及從站點用量介面讀取的帳號維度 token 用量與「本視窗額度全部使用約多少 token」換算；另提供「請求記錄」大彈窗，按視窗篩選分頁展示每次請求明細與區間合計；支援 token 登入、手動與定時重新整理、訂閱切換，中英繁三語介面，請求失敗時保留上一次快照。"
+    "default": "Client script plugin: a persistent entry in the chat input bar opens a hover panel showing Snow AI Router subscription quota - plan, status and expiry, used quota and quota windows - plus an exhaustion forecast with hourly burn rate and account-wide token usage read from the site usage API, including a whole-window quota token estimate. A dedicated request-log dialog lists per-request details with window filters, pagination and a range total. The main view action row offers Request log, All plans and Open site; Open site just opens the site home page from the configured server URL without any write request. Supports token sign-in, manual and scheduled refresh, subscription switching, and keeps the last snapshot when a request fails.",
+    "zh-CN": "客户端脚本插件：聊天输入栏常驻入口，悬停展开 Snow AI Router 订阅余量（订阅计划、状态与有效期、已用额度与配额窗口），并给出额度耗尽预测、每小时消耗，以及从站点用量接口读取的账号维度 token 用量与「本窗口额度全部使用约多少 token」换算；另提供「请求记录」大弹窗，按窗口筛选分页展示每次请求明细与区间合计。主视图操作行提供「请求记录」「查看所有套餐」「打开站点」，其中「打开站点」按设置里的服务地址打开站点首页，只做跳转、不发起写请求。支持 token 登录、手动与定时刷新、订阅切换，中英繁三语界面，请求失败时保留上一次快照。",
+    "zh-TW": "客戶端腳本外掛：聊天輸入列常駐入口，懸停展開 Snow AI Router 訂閱餘量（訂閱方案、狀態與有效期、已用額度與配額視窗），並給出額度耗盡預測、每小時消耗，以及從站點用量介面讀取的帳號維度 token 用量與「本視窗額度全部使用約多少 token」換算；另提供「請求記錄」大彈窗，按視窗篩選分頁展示每次請求明細與區間合計。主視圖操作列提供「請求記錄」「檢視所有方案」「開啟站點」，其中「開啟站點」按設定裡的服務位址開啟站點首頁，只做跳轉、不發起寫請求。支援 token 登入、手動與定時重新整理、訂閱切換，中英繁三語介面，請求失敗時保留上一次快照。"
   },
   "author": "azhu949",
   "repo": "https://github.com/azhu949/snow-plugins",
   "homepage": "https://github.com/azhu949/snow-plugins/tree/main/snow-subscription-meter",
-  "version": "0.1.7",
-  "tag": "subscription-meter/v0.1.7",
+  "version": "0.1.8",
+  "tag": "subscription-meter/v0.1.8",
   "asset": "snow-subscription-meter.user.js",
-  "downloadUrl": "https://github.com/azhu949/snow-plugins/releases/download/subscription-meter%2Fv0.1.7/snow-subscription-meter.user.js",
-  "sha256": "6a42c5fd00b4c69fe4ecfe61cda55a74e56de108e461aa07b95e306fedbdc8b5",
+  "downloadUrl": "https://github.com/azhu949/snow-plugins/releases/download/subscription-meter%2Fv0.1.8/snow-subscription-meter.user.js",
+  "sha256": "5d3f2eee12b57bf4eef5f3a45103edc6d0d49380f84b2219084b2c1271897bfc",
   "icon": "lucide:CalendarClock",
   "privacy": [],
   "tags": [
