@@ -1095,6 +1095,37 @@
     },
     {
       "kind": "script",
+      "id": "snow.async-compress-threshold",
+      "name": {
+        "default": "Async Compress Threshold",
+        "zh-CN": "异步压缩阈值可调",
+        "zh-TW": "非同步壓縮閾值可調"
+      },
+      "description": {
+        "default": "Client script: give each API profile its own upper threshold (30%–100%, default 50%) for the Async compress switch. The cap is stored in the profile's configJson and preserved across export/import; the switch sits in the title row of the cap slider like the auto-compress switch, keeps the host's visibility and enable logic, and imported profiles exceeding their own cap are reconciled automatically.",
+        "zh-CN": "客户端脚本：为每个 API 档案单独配置「异步压缩」开关的最高阈值（30%–100%，默认 50%），上限保存在该档案 configJson 中并随导出/导入保留；异步压缩开关位于「异步压缩阈值上限」滑杆标题行，与「自动压缩阈值」开关一致，开关出现与启用逻辑沿用宿主实现；导入后自动校正超过自身上限的档案。",
+        "zh-TW": "用戶端腳本：為每個 API 設定檔單獨設定「非同步壓縮」開關的最高閾值（30%–100%，預設 50%），上限儲存於該設定檔 configJson 並隨匯出/匯入保留；開關位於「非同步壓縮閾值上限」滑桿標題列，出現與啟用邏輯沿用宿主，匯入後自動校正超過自身上限的設定檔。"
+      },
+      "author": "kedou",
+      "repo": "https://github.com/xb0or/snow-plugins",
+      "version": "1.1.3",
+      "tag": "async-compress-threshold/v1.1.3",
+      "asset": "snow-async-compress-threshold.user.js",
+      "sha256": "f71b2c1f569a94ff9823ac183c707cbd3989cdefacbe637469b5ec0d3e4070a0",
+      "privacy": [
+        "apiKeys"
+      ],
+      "tags": [
+        "client-script",
+        "api-settings",
+        "compress",
+        "threshold",
+        "async-compress"
+      ],
+      "icon": "lucide:SlidersHorizontal"
+    },
+    {
+      "kind": "script",
       "id": "snow.copy-last-ai-message",
       "name": {
         "default": "Conversation menu: copy last AI message",
