@@ -11,10 +11,10 @@
   },
   "author": "kedou",
   "repo": "https://github.com/xb0or/snow-plugins",
-  "version": "1.5.3",
-  "tag": "token-leaderboard/v1.5.3",
+  "version": "1.5.4",
+  "tag": "token-leaderboard/v1.5.4",
   "asset": "snow-token-leaderboard.user.js",
-  "sha256": "a39ce59ff63c1c781b69c4e8c1907ff351bf552dc5d56ce80a881273b77bb289",
+  "sha256": "867c78de6b95134516b15dd2accdcd4541a1d2fd9eaacb8e2f13a22e442cf2ff",
   "privacy": ["usage"],
   "tags": ["client-script", "usage", "leaderboard", "rank", "token"],
   "icon": "lucide:Trophy"
