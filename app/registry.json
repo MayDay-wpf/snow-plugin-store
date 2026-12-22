@@ -845,11 +845,11 @@
       "author": "azhu949",
       "repo": "https://github.com/azhu949/snow-plugins",
       "homepage": "https://github.com/azhu949/snow-plugins/tree/main/snow-token-meter",
-      "version": "1.1.0",
-      "tag": "token-meter/v1.1.0",
+      "version": "1.1.1",
+      "tag": "token-meter/v1.1.1",
       "asset": "snow-token-meter.user.js",
-      "downloadUrl": "https://github.com/azhu949/snow-plugins/releases/download/token-meter%2Fv1.1.0/snow-token-meter.user.js",
-      "sha256": "b5e44566d4332096f227c61077bac59186dce9ccf72cd7989843b58f407f66c4",
+      "downloadUrl": "https://github.com/azhu949/snow-plugins/releases/download/token-meter%2Fv1.1.1/snow-token-meter.user.js",
+      "sha256": "9a170581a3beb364adfb0425f9cb2659e9eedcec9ba0281e3ce8c5637f81ea6d",
       "icon": "lucide:Gauge",
       "privacy": [
         "usage"
