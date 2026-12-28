@@ -6,24 +6,28 @@
     "zh-CN": "成本核算看板"
   },
   "description": {
-    "default": "Estimate API usage cost from usage statistics with built-in / OpenRouter-synced per-model prices, daily cost chart and CSV export. Publishes its normalized price table as a snapshot for client scripts (e.g. session-stats-pills).",
-    "zh-CN": "读取使用量统计，按内置官方刊例/OpenRouter 换算单价估算各模型 API 使用成本，支持每日成本条形图与 CSV 导出，可一键从 OpenRouter 同步价格；并把归一化价格表发布为快照，供客户端脚本（如「会话统计条」）复用同一套单价。"
+    "default": "Estimate API usage cost from usage statistics with official pricing for popular models (including DeepSeek Beijing-time peak/off-peak), fuzzy model-name matching, project/conversation filtering (with sub-agent/swarm child chats), a responsive dashboard, CSV/JSON backup export, and an optional uninstall backup reminder script.",
+    "zh-CN": "读取使用量统计，按主流模型官方价（含 DeepSeek 北京时间峰谷价）与模糊匹配估算各模型 API 使用成本，支持按项目与项目内会话（含子代理/蜂群子会话）筛选，提供响应式看板、每日成本柱状图、模型明细、可折叠单价设置、CSV/JSON 备份导出与卸载前备份提醒脚本。"
   },
   "repo": "https://github.com/xb0or/snow-plugins",
-  "version": "1.2.4",
-  "tag": "usage-cost/v1.2.4",
-  "asset": "com.seagull.usage-cost-1.2.4.zip",
-  "sha256": "ed1f3ee7b94ada9ca49a6985f39bbfddf622d43a820eb594dc61475dc96b4e43",
+  "version": "1.7.0",
+  "tag": "usage-cost/v1.7.0",
+  "asset": "com.seagull.usage-cost-1.7.0.zip",
+  "sha256": "3736e04768b5db753389c3072b5ebf7918fc1d54c8adc0d61bffbcb914c86cb8",
   "author": "kedou",
   "privacy": [
     "usage",
-    "network"
+    "network",
+    "conversations"
   ],
   "tags": [
     "usage",
     "cost",
     "dashboard",
-    "openrouter"
+    "openrouter",
+    "conversations",
+    "sub-agent",
+    "swarm"
   ],
   "icon": "lucide:CircleDollarSign"
 }
